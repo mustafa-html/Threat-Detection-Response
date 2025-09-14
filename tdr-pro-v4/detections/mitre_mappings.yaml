@@ -1,0 +1,12 @@
+credential_stuffing:
+  technique_id: T1110.004
+  tactic: Credential Access
+  name: Credential Stuffing
+data_exfil:
+  technique_id: T1041
+  tactic: Exfiltration
+  name: Exfiltration Over C2 Channel
+lateral_movement:
+  technique_id: T1021
+  tactic: Lateral Movement
+  name: Remote Services
